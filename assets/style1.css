@@ -1,0 +1,15 @@
+.block{ 
+  align-content: center; 
+  font-style: oblique;   
+  margin-left: 50%;
+  border:  1 px solid black;
+}
+button{
+    background-color: dodgerblue;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+a{
+    text-decoration: none;
+}

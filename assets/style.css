@@ -1,0 +1,24 @@
+.info{
+    width: 50%;
+    height: 10em;
+    font-size: medium;
+    color: darkgray;
+    padding: 20px;
+    text-align: left;
+    margin-top: 48px;
+    margin-right: 48px;
+    float: right;
+}
+.info h2{
+     color: black;
+
+}
+#profile-img{
+    float:left;
+    width: 20%;
+    height: 20%;
+    margin-top: 48px;
+}
+.heading{
+     font-size: 48px;
+}
